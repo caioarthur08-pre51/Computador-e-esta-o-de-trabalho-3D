@@ -48,6 +48,49 @@ Depois que o arquivo for criado, abra `projeto/estacao_trabalho.blend` no Blende
 5. O revisor baixa a branch do PR e abre o `.blend` localmente. O diff do GitHub não substitui essa verificação de um arquivo binário.
 6. Após aprovação e merge, a etapa seguinte começa da `main` atualizada.
 
+## Etapas de desenvolvimento
+
+- [x] Etapa 01 — Planejamento e definição do escopo.
+- [x] Etapa 02 — Fundamentação teórica.
+- [x] Etapa 03 — Arquivo base, organização e colaboração.
+- [x] Etapa 04 — Modelagem dos cinco objetos principais.
+- [ ] Transformações geométricas e registro matemático final.
+- [ ] Materiais e texturas.
+- [ ] Iluminação e câmera.
+- [ ] Animação.
+- [ ] Renderização e testes.
+- [ ] Artigo científico e apresentação.
+
+## Estado atual do projeto
+
+A estação de trabalho tridimensional encontra-se modelada, contendo mesa, gabinete, monitor, teclado e mouse.
+
+### Técnicas implementadas
+
+- Modelagem a partir de cubos, cilindros e esfera UV.
+- Transformações geométricas de translação, rotação e escala.
+- Edição de malha com Inset Faces e extrusão.
+- Modificadores Array para distribuição das teclas.
+- Suavização de superfície com Shade Smooth.
+- Parenting entre o corpo e a roda de rolagem do mouse.
+- Organização dos objetos em seis coleções.
+
+### Arquivo principal
+
+`projeto/estacao_trabalho.blend`
+
+### Evidências do desenvolvimento
+
+- `evidencias/etapa_02/` — fundamentação e experimentos práticos.
+- `evidencias/etapa_04/` — processo de modelagem tridimensional.
+
+### Próximas etapas
+
+Conferência das transformações geométricas, configuração dos materiais, iluminação, câmera, animação e renderização.
+
+O arquivo deverá ser revisado localmente no Blender antes da integração definitiva à branch main.
+
+O detalhamento das atividades e das responsabilidades individuais será mantido no Notion da equipe.
 O detalhamento e o estado das 12 etapas ficam na [página do projeto no Notion](https://app.notion.com/p/42ee84185835801ba662d0199ee50b36), para evitar listas divergentes neste README.
 
 Este projeto tem finalidade acadêmica e demonstrativa; não representa um computador funcional.
