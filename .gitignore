@@ -1,0 +1,14 @@
+# Backups do Blender
+*.blend[0-9]*
+
+# Arquivos temporarios
+*.tmp
+*.bak
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
+
+# Previews e caches
+/previews/
+/cache/
