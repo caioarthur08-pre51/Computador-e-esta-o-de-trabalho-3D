@@ -1,6 +1,6 @@
 # ETAPA 07 — Iluminação, câmera e composição
 
-Foi utilizada uma ferramenta de Inteligência Artificial generativa (ChatGPT) como apoio durante o desenvolvimento desta etapa para auxiliar na compreensão dos recursos de câmera e iluminação do Blender e na organização da documentação. 
+Foi utilizada uma ferramenta de Inteligência Artificial generativa (ChatGPT) como apoio durante o desenvolvimento desta etapa para auxiliar na compreensão dos recursos de câmera e iluminação do Blender e na organização da documentação.
 
 ## 1. Objetivo
 
