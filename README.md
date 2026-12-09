@@ -10,7 +10,7 @@ Os produtos previstos pelo enunciado são o arquivo `.blend`, imagens renderizad
 
 ## Ferramentas
 
-- Blender 4.5 LTS: versão indicada para iniciar o projeto; atualizar este registro se a equipe usar outra versão.
+- Blender 5.3.0: versão usada para salvar o arquivo principal a partir da etapa 05. Use essa versão ou outra posterior compatível para abrir e editar o `.blend`.
 - Git e GitHub: histórico e revisão das entregas.
 - Git LFS: armazenamento do arquivo `.blend`.
 - Notion: [instruções das etapas e critérios de aceite](https://app.notion.com/p/42ee84185835801ba662d0199ee50b36).
