@@ -20,12 +20,12 @@ Foi utilizada a câmera `CAM_Principal`, posicionada em perspectiva oblíqua e e
 | Posição X | 6,0 |
 | Posição Y | -9,5 |
 | Posição Z | 6,0 |
-| Rotação X | 72,0° |
+| Rotação X | 71,1° |
 | Rotação Y | 0° |
 | Rotação Z | 32,3° |
-| Comprimento focal | 38 mm |
+| Comprimento focal | 34 mm |
 
-O comprimento focal foi ajustado para 38 mm. A câmera mantém a estação inteira dentro do quadro, com margem em torno da mesa e visão clara do teclado.
+O comprimento focal foi ajustado para 34 mm. A câmera mantém a mesa inteira dentro do quadro, inclusive os quatro pés, com margem em torno da cena e visão clara do teclado.
 
 ## 3. Configuração da iluminação
 
@@ -121,7 +121,7 @@ As imagens permitem comparar visualmente os resultados obtidos em cada configura
 
 ## 8. Resultado final
 
-A câmera principal foi configurada com comprimento focal de 38 mm e enquadramento oblíquo dos cinco elementos principais da estação de trabalho.
+A câmera principal foi configurada com comprimento focal de 34 mm e enquadramento oblíquo dos cinco elementos principais da estação de trabalho.
 
 Foram adicionadas duas fontes de iluminação do tipo Área, com potências de 1.500 W e 500 W, respectivamente.
 
