@@ -50,7 +50,7 @@ Depois que o arquivo for criado, abra `projeto/estacao_trabalho.blend` no Blende
 
 ## Estado atual do projeto
 
-A estação de trabalho tridimensional encontra-se modelada, contendo mesa, gabinete, monitor, teclado e mouse.
+A estação de trabalho tridimensional contém mesa, gabinete, monitor, teclado e mouse. As transformações, os materiais, a câmera e duas fontes de luz estão configurados no arquivo principal.
 
 ### Técnicas implementadas
 
@@ -61,6 +61,8 @@ A estação de trabalho tridimensional encontra-se modelada, contendo mesa, gabi
 - Suavização de superfície com Shade Smooth.
 - Parenting entre o corpo e a roda de rolagem do mouse.
 - Organização dos objetos em seis coleções.
+- Sete materiais configurados com Principled BSDF.
+- Câmera principal e duas luzes do tipo Area, com comparação visual da iluminação.
 
 ### Arquivo principal
 
@@ -70,10 +72,13 @@ A estação de trabalho tridimensional encontra-se modelada, contendo mesa, gabi
 
 - `evidencias/etapa_02/` — fundamentação e experimentos práticos.
 - `evidencias/etapa_04/` — processo de modelagem tridimensional.
+- `evidencias/etapa5/` — valores e capturas das transformações.
+- `evidencias/etapa6/` — configuração de material representativo.
+- `evidencias/etapa7/` — prévias renderizadas com as luzes ligadas e desligadas.
 
 ### Próximas etapas
 
-Conferência das transformações geométricas, configuração dos materiais, iluminação, câmera, animação e renderização.
+Animação curta, renders finais, artigo científico e apresentação/defesa, conforme as próximas etapas do Notion.
 
 Cada nova versão do arquivo .blend deverá ser revisada localmente no Blender antes de ser integrada à main.
 
