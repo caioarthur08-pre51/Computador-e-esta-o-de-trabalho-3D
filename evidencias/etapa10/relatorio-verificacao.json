@@ -1,0 +1,192 @@
+{
+ "blender": "5.3.1",
+ "file_version": [
+  5,
+  3,
+  31
+ ],
+ "colecoes": {
+  "01_Mesa": [
+   "mesa_tampo",
+   "mesa_pe_01",
+   "mesa_pe_02",
+   "mesa_pe_03",
+   "mesa_pe_04"
+  ],
+  "02_Gabinete": [
+   "gabinete_corpo",
+   "gabinete_painel_frontal",
+   "gabinete_botao_energia",
+   "gabinete_grade_01",
+   "gabinete_grade_02",
+   "gabinete_grade_03",
+   "gabinete_grade_04",
+   "gabinete_grade_05"
+  ],
+  "03_Monitor": [
+   "monitor_carcaca",
+   "monitor_tela",
+   "monitor_base",
+   "monitor_haste"
+  ],
+  "04_Teclado": [
+   "teclado_base",
+   "teclado_teclas",
+   "teclado_espaco",
+   "teclado_auxiliar_01",
+   "teclado_auxiliar_02"
+  ],
+  "05_Mouse": [
+   "mouse_corpo",
+   "mouse_scroll"
+  ],
+  "06_Luzes_Camera": [
+   "CAM_Principal",
+   "LUZ_Principal_Area",
+   "LUZ_Secundaria_Area",
+   "CAM_Detalhe"
+  ]
+ },
+ "materiais": [
+  "MAT_Azul_Botao",
+  "MAT_Cinza_Carcacas",
+  "MAT_Grafite_Gabinete",
+  "MAT_Madeira_Tampo",
+  "MAT_Metal_Grades",
+  "MAT_Metal_Mesa",
+  "MAT_Tela_Escura"
+ ],
+ "materiais_shader": {
+  "MAT_Azul_Botao": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Cinza_Carcacas": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Grafite_Gabinete": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Madeira_Tampo": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Metal_Grades": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Metal_Mesa": [
+   "BSDF_PRINCIPLED"
+  ],
+  "MAT_Tela_Escura": [
+   "BSDF_PRINCIPLED"
+  ]
+ },
+ "cameras": {
+  "CAM_Principal": {
+   "loc": [
+    6.0,
+    -9.5,
+    6.0
+   ],
+   "rot_deg": [
+    71.09,
+    0.0,
+    32.28
+   ],
+   "lens": 34.0
+  },
+  "CAM_Detalhe": {
+   "loc": [
+    3.1,
+    -4.3,
+    4.35
+   ],
+   "rot_deg": [
+    71.22,
+    -0.0,
+    32.89
+   ],
+   "lens": 42.0
+  }
+ },
+ "camera_ativa": "CAM_Principal",
+ "luzes": {
+  "LUZ_Principal_Area": {
+   "tipo": "AREA",
+   "W": 1500.0,
+   "size": 4.0
+  },
+  "LUZ_Secundaria_Area": {
+   "tipo": "AREA",
+   "W": 500.0,
+   "size": 4.0
+  }
+ },
+ "keyframes": {
+  "location[0]": [
+   [
+    1,
+    1.63
+   ],
+   [
+    145,
+    2.33
+   ],
+   [
+    288,
+    1.63
+   ]
+  ],
+  "location[1]": [
+   [
+    1,
+    -0.68
+   ],
+   [
+    145,
+    -0.68
+   ],
+   [
+    288,
+    -0.68
+   ]
+  ],
+  "location[2]": [
+   [
+    1,
+    2.843
+   ],
+   [
+    145,
+    2.843
+   ],
+   [
+    288,
+    2.843
+   ]
+  ]
+ },
+ "animados": [
+  "mouse_corpo"
+ ],
+ "render": {
+  "engine": "BLENDER_EEVEE",
+  "res": [
+   1280,
+   720,
+   100
+  ],
+  "samples": 16,
+  "fps": 24.0,
+  "frames": [
+   1,
+   288
+  ],
+  "formato": "FFMPEG",
+  "container": "MPEG4",
+  "codec": "H264",
+  "qualidade": "HIGH",
+  "saida": "//../renders/animacao_mouse_"
+ },
+ "imagens_externas": [],
+ "libs": [],
+ "apos_pack_externas": []
+}

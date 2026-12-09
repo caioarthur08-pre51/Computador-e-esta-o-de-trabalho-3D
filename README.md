@@ -10,7 +10,7 @@ Os produtos previstos pelo enunciado são o arquivo `.blend`, imagens renderizad
 
 ## Ferramentas
 
-- Blender 5.3.0: versão usada para salvar o arquivo principal a partir da etapa 05. Use essa versão ou outra posterior compatível para abrir e editar o `.blend`.
+- Blender 5.3: o arquivo principal foi salvo no 5.3.0 a partir da etapa 05 e no 5.3.1 a partir da etapa 08. Use uma versão 5.3 ou posterior compatível para abrir e editar o `.blend`.
 - Git e GitHub: histórico e revisão das entregas.
 - Git LFS: armazenamento do arquivo `.blend`.
 - Notion: [instruções das etapas e critérios de aceite](https://app.notion.com/p/42ee84185835801ba662d0199ee50b36).
@@ -21,7 +21,7 @@ Os produtos previstos pelo enunciado são o arquivo `.blend`, imagens renderizad
 | --- | --- |
 | `projeto/` | Arquivo principal `estacao_trabalho.blend` |
 | `evidencias/` | Capturas do processo de desenvolvimento |
-| `renders/` | Imagens finais e, se couber, vídeo da animação |
+| `renders/` | Imagens finais e vídeo da animação |
 | `artigo/` | Artigo científico e figuras necessárias |
 
 As pastas contêm inicialmente arquivos `.gitkeep` para que existam no Git antes dos produtos finais.
@@ -50,7 +50,7 @@ Depois que o arquivo for criado, abra `projeto/estacao_trabalho.blend` no Blende
 
 ## Estado atual do projeto
 
-A estação de trabalho tridimensional contém mesa, gabinete, monitor, teclado e mouse. As transformações, os materiais, a câmera e duas fontes de luz estão configurados no arquivo principal.
+A estação de trabalho tridimensional contém mesa, gabinete, monitor, teclado e mouse. As transformações, os materiais, duas câmeras, duas fontes de luz e uma animação de 12 segundos do mouse estão configurados no arquivo principal. As imagens finais e o vídeo da animação estão em `renders/`.
 
 ### Técnicas implementadas
 
@@ -63,6 +63,13 @@ A estação de trabalho tridimensional contém mesa, gabinete, monitor, teclado 
 - Organização dos objetos em seis coleções.
 - Sete materiais configurados com Principled BSDF.
 - Câmera principal e duas luzes do tipo Area, com comparação visual da iluminação.
+- Câmera de detalhe (`CAM_Detalhe`) para o enquadramento aproximado do teclado e do mouse.
+- Animação por keyframes: translação do mouse em X (quadros 1, 145 e 288, 24 fps, 12 s), com interpolação Bézier.
+- Renderização com EEVEE: imagens finais em PNG e vídeo MP4 (H.264).
+
+### Documentação das etapas
+
+A pasta `docs/` contém o registro técnico das etapas 05 a 10 (`etapa5_transformacoes.md` a `etapa10_verificacao.md`).
 
 ### Arquivo principal
 
@@ -75,10 +82,13 @@ A estação de trabalho tridimensional contém mesa, gabinete, monitor, teclado 
 - `evidencias/etapa5/` — valores e capturas das transformações.
 - `evidencias/etapa6/` — configuração de material representativo.
 - `evidencias/etapa7/` — prévias renderizadas com as luzes ligadas e desligadas.
+- `evidencias/etapa8/` — curva e posições da animação do mouse.
+- `evidencias/etapa9/` — registro das configurações de renderização.
+- `evidencias/etapa10/` — verificação do projeto completo e matriz de evidências.
 
 ### Próximas etapas
 
-Animação curta, renders finais, artigo científico e apresentação/defesa, conforme as próximas etapas do Notion.
+Artigo científico e apresentação/defesa, conforme as próximas etapas do Notion.
 
 Cada nova versão do arquivo .blend deverá ser revisada localmente no Blender antes de ser integrada à main.
 
