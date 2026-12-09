@@ -10,7 +10,7 @@ Também foi utilizado um exemplo real do modelo para demonstrar a representaçã
 
 ## 2. Ambiente e arquivo utilizado
 
-- Software: Blender 4.5.11 LTS
+- Software: Blender 5.3.0 (versão em que este `.blend` foi salvo)
 - Arquivo: `projeto/estacao_trabalho.blend`
 - Branch: `etapa5-transformacoes`
 
@@ -20,17 +20,17 @@ As alterações foram realizadas diretamente no modelo tridimensional da estaç�
 
 ### 3.1. Translação do mouse
 
-A primeira transformação foi aplicada ao objeto `mouse_corpo`, deslocando-o no sentido negativo do eixo X.
+A primeira transformação foi aplicada ao objeto `mouse_corpo`, deslocando-o no sentido negativo do eixo X. Após a ampliação descrita na seção 3.3, o objeto também foi elevado em Z para manter sua base apoiada no tampo.
 
-O deslocamento foi de 0,15 unidade, mantendo as coordenadas Y e Z inalteradas.
+O deslocamento total do ponto de origem foi de -0,15 unidade em X e +0,013 unidade em Z; Y permaneceu inalterado.
 
 | Coordenada | Valor inicial | Valor final |
 |---|---:|---:|
 | X | 1,78 | 1,63 |
 | Y | -0,68 | -0,68 |
-| Z | 2,83 | 2,83 |
+| Z | 2,83 | 2,843 |
 
-A operação foi realizada por meio da alteração da coordenada X do objeto.
+A posição final foi conferida no `.blend`: o ponto mais baixo do corpo do mouse está em Z = 2,700, coincidente com a superfície superior do tampo. O pequeno ajuste em Z corrige a interseção que a ampliação do mouse havia causado.
 
 A roda do mouse (`mouse_scroll`) acompanha o corpo devido à relação de parentesco configurada no modelo, preservando a composição do componente.
 
@@ -82,7 +82,7 @@ Após as transformações, foi realizada uma verificação visual dos componente
 
 Foram observados os seguintes resultados:
 
-- O mouse permaneceu apoiado sobre a mesa após a translação.
+- O mouse ficou apoiado sobre a mesa após a translação e a correção de altura.
 - A roda acompanhou o deslocamento e a ampliação do corpo do mouse.
 - O teclado permaneceu montado após a rotação de suas cinco peças.
 - A ampliação do mouse preservou suas proporções.
@@ -111,7 +111,7 @@ T=
 \begin{bmatrix}
 1&0&0&-0,15\\
 0&1&0&0\\
-0&0&1&0\\
+0&0&1&0,013\\
 0&0&0&1
 \end{bmatrix}
 \]
@@ -129,7 +129,7 @@ P'=
 \begin{bmatrix}
 1&0&0&-0,15\\
 0&1&0&0\\
-0&0&1&0\\
+0&0&1&0,013\\
 0&0&0&1
 \end{bmatrix}
 \begin{bmatrix}
@@ -147,7 +147,7 @@ P'=
 \begin{bmatrix}
 1,63\\
 -0,68\\
-2,83\\
+2,843\\
 1
 \end{bmatrix}
 \]
@@ -161,10 +161,10 @@ P=(1,78;\,-0,68;\,2,83)
 Para:
 
 \[
-P'=(1,63;\,-0,68;\,2,83)
+P'=(1,63;\,-0,68;\,2,843)
 \]
 
-O resultado matemático corresponde ao deslocamento efetivamente realizado no Blender.
+O resultado matemático corresponde à posição final efetivamente salva no Blender. A escala de 1,1 altera as dimensões do mouse, enquanto a matriz acima representa o deslocamento líquido de seu ponto de origem.
 
 ## 6. Conceitos matemáticos envolvidos
 
@@ -201,3 +201,4 @@ As evidências visuais das transformações realizadas estão disponíveis no di
 - `visao-geral.png`: visão geral do modelo tridimensional.
 - `translacao-rotacao.png`: registro das transformações de translação e rotação.
 - `escala-mouse.png`: registro da escala aplicada ao mouse.
+- `posicao-mouse-antes-depois.png`: comparação dos valores de Location dos arquivos `.blend` anterior e final.

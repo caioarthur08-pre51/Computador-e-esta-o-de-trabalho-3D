@@ -10,22 +10,22 @@ Também foram realizados testes com as fontes de iluminação ativadas e desativ
 
 ## 2. Configuração da câmera
 
-Foi utilizada a câmera `CAM_Principal`, posicionada para enquadrar os cinco elementos principais da estação de trabalho: mesa, gabinete, monitor, teclado e mouse.
+Foi utilizada a câmera `CAM_Principal`, posicionada em perspectiva oblíqua e elevada para enquadrar os cinco elementos principais da estação de trabalho: mesa, gabinete, monitor, teclado e mouse. Esse ângulo deixa visíveis as teclas e a profundidade dos objetos.
 
 **Configurações da câmera:**
 
 | Parâmetro | Valor |
 |---|---|
 | Nome | CAM_Principal |
-| Posição X | -0,08 |
-| Posição Y | -13,411 |
-| Posição Z | 3,214 |
-| Rotação X | 85,2° |
+| Posição X | 6,0 |
+| Posição Y | -9,5 |
+| Posição Z | 6,0 |
+| Rotação X | 72,0° |
 | Rotação Y | 0° |
-| Rotação Z | -0,8° |
-| Comprimento focal | 50 mm |
+| Rotação Z | 32,3° |
+| Comprimento focal | 38 mm |
 
-O comprimento focal foi ajustado para 50 mm, permitindo obter um enquadramento adequado dos componentes da estação de trabalho.
+O comprimento focal foi ajustado para 38 mm. A câmera mantém a estação inteira dentro do quadro, com margem em torno da mesa e visão clara do teclado.
 
 ## 3. Configuração da iluminação
 
@@ -77,15 +77,15 @@ Foram realizados três testes para analisar o comportamento das fontes luminosas
 
 **Teste 1 — Sem iluminação principal**
 
-A luz principal foi desativada, mantendo a luz secundária ligada. O objetivo foi observar a iluminação da cena sem a fonte predominante.
+A luz principal foi desativada, mantendo a luz secundária ligada. O gabinete e a frente do teclado ficaram mais escuros, enquanto o tampo e as partes voltadas para a luz complementar continuaram visíveis.
 
 **Teste 2 — Sem iluminação secundária**
 
-A luz secundária foi desativada, mantendo a luz principal ligada. Esse teste permitiu observar o resultado produzido exclusivamente pela iluminação principal.
+A luz secundária foi desativada, mantendo a luz principal ligada. A frente dos objetos ficou mais clara, mas as superfícies laterais e as regiões sob a mesa permaneceram mais escuras.
 
 **Teste 3 — Iluminação completa**
 
-As duas fontes de iluminação foram ativadas simultaneamente. Essa configuração foi utilizada como referência para a composição final da cena.
+As duas fontes de iluminação foram ativadas simultaneamente. A luz complementar suavizou as áreas escuras sem apagar todas as sombras; essa configuração ficou salva no arquivo principal.
 
 As comparações permitiram observar as diferenças na distribuição da iluminação e na aparência dos objetos conforme a fonte luminosa utilizada.
 
@@ -109,7 +109,7 @@ Os seguintes objetos foram adicionados à coleção:
 
 ## 7. Evidências
 
-As capturas de tela dos testes de iluminação foram armazenadas na pasta `evidencias/etapa7`.
+As prévias renderizadas dos testes de iluminação foram armazenadas na pasta `evidencias/etapa7`. Foram produzidas com a mesma câmera e resolução de prévia de 960 × 540 pixels para permitir comparação direta; o arquivo `.blend` conserva a configuração de 1920 × 1080 pixels para as etapas de renderização final.
 
 Os arquivos registram as seguintes configurações:
 
@@ -121,7 +121,7 @@ As imagens permitem comparar visualmente os resultados obtidos em cada configura
 
 ## 8. Resultado final
 
-A câmera principal foi configurada com comprimento focal de 50 mm e enquadramento dos cinco elementos principais da estação de trabalho.
+A câmera principal foi configurada com comprimento focal de 38 mm e enquadramento oblíquo dos cinco elementos principais da estação de trabalho.
 
 Foram adicionadas duas fontes de iluminação do tipo Área, com potências de 1.500 W e 500 W, respectivamente.
 
