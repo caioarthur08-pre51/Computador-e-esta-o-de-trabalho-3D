@@ -29,17 +29,17 @@ Com o `.blend` reaberto, os quadros 1 e 145 foram renderizados novamente com as 
 
 | Comparação | Diferença média (escala 0–255) |
 |---|---:|
-| Render de teste × quadro do vídeo (quadro 1) | 0,000 (idênticos) |
-| Render de teste × quadro do vídeo (quadro 145) | 0,000 (idênticos) |
+| Render de teste × quadro original usado no vídeo (quadro 1) | 0,000 (idênticos) |
+| Render de teste × quadro original usado no vídeo (quadro 145) | 0,000 (idênticos) |
 | Quadros do MP4 × quadros originais (1, 145, 288) | 0,45 a 0,54 (apenas compressão H.264) |
 
-Isso confirma que o vídeo entregue corresponde exatamente ao arquivo salvo.
+Isso confirma que o vídeo entregue corresponde ao arquivo salvo. Os quadros do MP4 apresentam pequenas diferenças de compressão H.264 em relação às imagens originais.
 
 O vídeo foi aberto fora do Blender: 12,000 s, 288 quadros, 1280 × 720, H.264, 24 fps e nenhum quadro preto.
 
 ### 2.3. Visualização Solid, Material Preview e Rendered
 
-O ambiente desta verificação não tem interface gráfica, então a comparação entre os modos de viewport é feita pela equipe ao abrir o arquivo (ver seção 5). As capturas de viewport já registradas nas etapas 04 a 06 (modo Solid) e os renders das etapas 07 e 09 servem como referência.
+A verificação original foi feita em modo sem interface gráfica. Na revisão independente, o arquivo também abriu no Blender com a cena visível em Solid. As capturas de viewport das etapas 04 a 06 e os renders das etapas 07 e 09 permitem comparar a visualização de trabalho com o resultado final. Material Preview e Rendered podem ser mostrados ao vivo seguindo a seção 5.
 
 ### 2.4. Recursos externos (Pack Resources)
 
@@ -52,7 +52,7 @@ O arquivo não usa imagens externas nem bibliotecas vinculadas (`bpy.data.images
 | Recursos ausentes | Nenhum: sem texturas externas ou bibliotecas. |
 | Partes modeladas fora de câmera | Nenhuma: as 24 malhas ficam inteiras dentro da `CAM_Principal` nos quadros 1, 145 e 288. |
 | Mouse que atravessa a mesa | Não ocorre: base em Z = 2,700 nos 288 quadros e nenhuma sobreposição com outros objetos (etapa 08). |
-| Vídeo diferente do `.blend` | Não: os renders de teste são idênticos aos quadros do vídeo. |
+| Vídeo diferente do `.blend` | Não: os renders de teste coincidem com os quadros originais usados na codificação; o MP4 apresenta apenas as diferenças esperadas da compressão H.264. |
 | Capturas sem correspondência com o resultado | Os valores das etapas 05 a 07 conferem com o arquivo (mouse em 1,63; -0,68; 2,843 com escala 0,264; 0,418; 0,143; teclado girado 5,00° em Z; luzes de 1500 W e 500 W; câmera de 34 mm). Observação: a etapa 07 registra 1920 × 1080 como resolução do arquivo; a etapa 09 alterou a saída para 1280 × 720 (vídeo), e as imagens finais continuam em 1920 × 1080. |
 | Afirmações de técnicas não usadas | As técnicas citadas no README existem no arquivo: `monitor_carcaca` tem 16 vértices e 14 faces (cubo + Inset Faces + extrusão); `mouse_corpo` é uma esfera UV de 482 vértices com Shade Smooth; o botão de energia e a roda de rolagem são cilindros de 32 lados; `teclado_teclas` usa dois modificadores Array (10 × 3 = 30 teclas); `mouse_scroll` é filha de `mouse_corpo`. |
 | Arquivo principal sem backup | Cada versão do `.blend` fica preservada no histórico do Git (via Git LFS) a cada PR integrado à `main`. |
@@ -88,13 +88,13 @@ git lfs pull
 
 ## 6. Limitações registradas
 
-- As capturas da interface do Blender (Timeline com os keyframes e painel Output Properties) precisam ser feitas na máquina da equipe, porque o ambiente de verificação não tem interface gráfica.
+- A Timeline e o painel Output Properties podem ser exibidos na demonstração. As evidências persistentes são o `.blend`, o gráfico da curva de animação, os quadros renderizados, o vídeo e as configurações registradas neste repositório.
 - O vídeo usa 16 amostras de EEVEE para manter o tempo de renderização viável; um leve ruído pode aparecer no tampo da mesa.
-- O teste de checkout por outra pessoa da equipe, a partir do PR, deve ser feito pelo revisor.
+- Em revisão independente do PR, foi feito checkout da branch com Git LFS. O `.blend` abriu no Blender 5.3.0; foram conferidos objetos, câmeras, luzes, materiais, 288 posições do mouse e a leitura integral dos 288 quadros do MP4.
 
 ## 7. Critérios de aceite
 
 - [x] Cada linha da matriz aponta para evidência verificável.
-- [x] Projeto, imagens e vídeo correspondem à mesma versão (render de teste idêntico ao vídeo). *Repetir a conferência na `main` após o merge.*
-- [ ] Outra pessoa faz checkout do PR com Git LFS, abre o `.blend` e mostra o resultado seguindo a seção 5. *(A cargo do revisor.)*
+- [x] Projeto, imagens e vídeo correspondem à mesma versão (quadros originais coincidem com o render de teste; o MP4 tem diferenças normais de compressão). *Repetir a conferência na `main` após o merge.*
+- [x] Outra pessoa fez checkout do PR com Git LFS, abriu o `.blend` e conferiu os resultados e a animação.
 - [x] Pendências corrigidas ou registradas como limitação real (seção 6).

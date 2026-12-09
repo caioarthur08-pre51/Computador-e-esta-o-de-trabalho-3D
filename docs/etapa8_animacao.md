@@ -119,7 +119,8 @@ Em um quadro intermediário qualquer \(f\), a matriz tem a mesma forma, com \(t_
 
 - `evidencias/etapa8/curva-location-x-mouse.png`: gráfico gerado a partir dos valores reais da curva de Location X do `.blend`, avaliados em cada quadro, com os três keyframes marcados.
 - `evidencias/etapa8/posicoes-keyframes.png`: quadros 1, 145 e 288 renderizados pela `CAM_Principal`, com as coordenadas de cada posição.
-- `evidencias/etapa8/timeline-keyframes.png`: captura da Timeline do Blender mostrando os keyframes. *(Captura da interface feita no computador da equipe.)*
+
+Os três keyframes também podem ser conferidos diretamente na Timeline do `.blend`. O gráfico da curva e os quadros renderizados acima registram as posições sem depender de uma captura adicional da interface.
 
 ## 10. Critérios de aceite
 

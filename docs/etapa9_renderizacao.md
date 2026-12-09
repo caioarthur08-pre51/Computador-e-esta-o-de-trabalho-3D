@@ -86,7 +86,8 @@ Para refazer as imagens finais, altere temporariamente a resolução para 1920 �
 - `renders/render_geral_estacao.png` e `renders/render_detalhe_teclado_mouse.png`: imagens finais.
 - `renders/animacao_mouse.mp4`: vídeo da animação.
 - `evidencias/etapa9/quadros-do-video.png`: seis quadros extraídos do MP4 entregue, mostrando o deslocamento do mouse ao longo dos 12 s.
-- `evidencias/etapa9/captura-output-properties.png`: captura do painel Output Properties do Blender. *(Captura da interface feita no computador da equipe.)*
+
+As configurações de saída foram conferidas no próprio `.blend` e estão registradas na seção 7; o painel Output Properties pode ser aberto durante a demonstração.
 
 ## 9. Critérios de aceite
 
